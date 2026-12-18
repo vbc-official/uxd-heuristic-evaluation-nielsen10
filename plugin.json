@@ -1,0 +1,17 @@
+{
+  "name": "uxd-heuristic-evaluation-nielsen10",
+  "displayName": "Structured UX Audit Using Nielsen's 10 Usability Heuristics (Kiểm toán UX chuyên sâu theo 10 nguyên tắc khả dụng của Nielsen)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/uxd-heuristic-evaluation-nielsen10",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Structured UX Audit Using Nielsen's 10 Usability Heuristics | Kiểm toán UX chuyên sâu theo 10 nguyên tắc khả dụng của Nielsen - Thực hiện đánh giá UX chuyên gia theo 10 Usability",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply uxd-heuristic-evaluation-nielsen10 (Kiểm toán UX chuyên sâu theo 10 nguyên tắc khả dụng của Nielsen) to my current task",
+    "Validate inputs and checklist for uxd-heuristic-evaluation-nielsen10"
+  ]
+}
